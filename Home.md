@@ -16,10 +16,10 @@ dependencies {
 ```
 ## Features
 * 1.It uses rxbinding to setOnClickListener.
-* 2.It uses Lifecycle framework component to manager adapters's rx lifecycle.
+* 2.It uses Lifecycle framework component to manage adapters's rx objects lifecycle.
 * 3.It can set duration for Obverable.throttleFirst() method. 
 ```
 BaseQuick.setDurationMilliSeconds(long duration);
 ```
 **Note: The duration unit is milliseconds here, and it's a global settting.
-Its default value is 1500 milliseonds.**
+Its default value is 1500 milliseconds.**
