@@ -11,7 +11,7 @@ allprojects {
 - 2.Add the dependency to your module:
 ```
 dependencies {
-        implementation 'com.github.chengqian0109:BaseRecyclerViewAdapterHelper:VERSION_CODE'
+        implementation 'com.github.chengqian0109:RecyclerViewAdapterHelper:1.0.0'
 }
 ```
 ## Features
@@ -19,5 +19,6 @@ dependencies {
 * 2.It uses Lifecycle framework component to manager adapters's rx lifecycle.
 * 3.It can set duration for Obverable.throttleFirst() method. 
 ```
-Note: The unit is milliseconds here.
+BaseQuick.setDurationMilliSeconds(long duration);
 ```
+**Note: The duration unit is milliseconds here, and it's a global settting.**
