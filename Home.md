@@ -21,4 +21,5 @@ dependencies {
 ```
 BaseQuick.setDurationMilliSeconds(long duration);
 ```
-**Note: The duration unit is milliseconds here, and it's a global settting.**
+**Note: The duration unit is milliseconds here, and it's a global settting.
+Its default value is 1500 milliseonds.**
